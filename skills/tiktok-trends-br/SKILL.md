@@ -1,0 +1,12 @@
+---
+name: tiktok-trends-br
+description: Pesquisar tendências atuais do TikTok, criar um vídeo vertical original em português e publicar ou agendar o vídeo aprovado em uma conta conectada. Usar para produzir TikToks com base no que está viralizando.
+---
+
+Usar Brasil e português brasileiro por padrão. Respeitar nicho, região, duração e conta especificados. Em uma execução agendada, reutilizar as preferências da tarefa.
+
+1. Consultar o TikTok Creative Center (https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en), selecionar a região e a janela mais recente disponível. Registrar data, período, link e sinal observável (posição, evolução ou volume). Comparar até três temas por atualidade e relevância para o público. Se a página estiver indisponível, procurar evidência pública recente específica do TikTok com região e data. Se faltar evidência, informar a lacuna e evitar apresentar um palpite como tendência.
+2. Escolher um tema e criar um roteiro original com abertura curta, demonstração ou exemplo concreto e conclusão. Verificar afirmações factuais. Usar imagens próprias, geradas ou licenciadas. Só usar uma faixa se a licença abranger a conta e o uso pretendido.
+3. Produzir um MP4 vertical 9:16 de aproximadamente 20 segundos. Usar um editor de vídeo disponível ou montar cenas com imagens e legendas em FFmpeg. Manter o texto afastado dos controles laterais e inferiores. Conferir duração, dimensões e legibilidade em quadros do início, meio e fim. Entregar o vídeo reproduzível, legenda editável e fontes.
+4. Para publicar, descobrir um conector com suporte explícito a posts orgânicos de vídeo no TikTok. Conferir conta e opções disponíveis. Apresentar a prévia final e permitir que o criador edite a legenda, escolha a visibilidade e ajuste interações e divulgações aplicáveis. Obter consentimento para aquele vídeo antes do envio. Para conteúdo já aprovado e inalterado, executar a publicação ou agendamento autorizado no conector, consultar o status e informar o link ou identificador. Diante de timeout, consultar o envio anterior antes de tentar novamente. Distinguir agendado, em processamento e publicado.
+5. Se a conta ou integração estiver indisponível, preservar o MP4 e informar a etapa pendente. Usar autenticação do provedor. Manter credenciais fora dos arquivos e do GitHub. Em rotinas recorrentes, automatizar a preparação e encaminhar cada prévia para aprovação. Consultar as regras vigentes em https://developers.tiktok.com/doc/content-sharing-guidelines/.
