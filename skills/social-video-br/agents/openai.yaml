@@ -1,0 +1,6 @@
+interface:
+  display_name: "Social Vídeo Brasil"
+  short_description: "Pesquise tendências e prepare vídeos verticais no Brasil"
+  default_prompt: "Use $social-video-br para pesquisar tendências no Brasil e preparar um vídeo para TikTok, Reels e Shorts."
+policy:
+  allow_implicit_invocation: true
